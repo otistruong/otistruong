@@ -47,7 +47,7 @@ I build small, useful systems, with a bias for calm interfaces and practical eng
 **On GitHub**
 
 <!-- ACTIVITY:START -->
-- `2026-11-14` starred [visualize-anything](https://github.com/otistruong/visualize-anything)
+- Quiet lately, in public at least.
 <!-- ACTIVITY:END -->
 
 <picture>
